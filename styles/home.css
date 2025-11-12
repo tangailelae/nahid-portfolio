@@ -1,0 +1,143 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar {
+    background-color: midnightblue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+
+.manu-item ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.manu-item a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-btn button {
+    padding: 5px 8px;
+    border: 2px solid rgb(102, 31, 255);
+    border-radius: 15px;
+}
+
+.intro-img {
+    margin-bottom: -4px;
+}
+
+
+.main-part {
+    /* height: 500px; */
+}
+
+.intro-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: lightblue;
+    height: 300px;
+}
+
+
+.experience-section {
+    display: flex;
+    justify-content: center;
+
+}
+
+.experience-card {
+    background-color: midnightblue;
+    padding: 10px;
+    width: 100px;
+    height: 60px;
+    color: white;
+    text-align: center;
+}
+
+#ex-middle-card {
+    border-left: 2px solid white;
+    border-right: 2px solid white;
+}
+
+.service-section {
+    margin: 10px 0px;
+}
+
+
+.service-section h2{
+    text-align: center;
+}
+
+.service-cards {
+    margin: 10px 0px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.service-card {
+    background-color: midnightblue;
+    width: 200px;
+    height: 300px;
+    border: 1px;
+    border-radius: 15px;
+
+}
+
+.service-card-img img {
+    width: 200px;
+    height: 120px;
+    border: 1px;
+    border-radius: 15px;
+}
+
+.service-card-body button {
+padding: 4px 7px;
+   border: 0px;
+   border-radius: 10px;
+
+}
+
+.service-card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 150px;
+    padding: 10px;
+     color: white;
+}
+
+/* footer */
+
+.footer {
+    background-color: midnightblue;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* projects  */
+.our-projects-section{
+margin: 20px 0px;
+}
+
+.project-card{
+    background-color: midnightblue;
+    height: 250px;
+    width: 225px;
+    border: 2px solid gainsboro;
+}
